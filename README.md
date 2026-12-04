@@ -64,5 +64,129 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-GimmePage is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://gimmepage.com/
+GimmePage provides a pay‑as‑you‑go web‑scraping API that returns the original HTML, browser‑rendered HTML, or Markdown of any public web page. Users send a page URL and receive the content along with metadata such as source status, final URL, and request cost. Credits are charged only for successful fetches, never expire, and start at $0.25 per 1,000 pages. The service offers optional residential proxy routing and rendering options, with no subscription fees. Documentation, pricing, and support are publicly available, and the API is accessible via simple GET requests with an API key in the Authorization header.
+
+**Areas:** Company · WebScraping · API · PayAsYouGo · DataExtraction
+
+## GimmePage on APIs.io
+
+Everything profiled for GimmePage is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/gimmepage/](https://apis.io/providers/gimmepage/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [GimmePage API](https://apis.io/apis/gimmepage/gimmepage-api-2/) — Public web scraping API providing original HTML, rendered HTML, or Markdown of any public web page.
+- [GimmePage API](https://apis.io/apis/gimmepage/gimmepage-api/) — GimmePage API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-04); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (5)
+
+The data models the API reads and writes.
+
+- [GetV1BalanceResponse](https://apis.io/schemas/gimmepage/gimmepage-get-v1-balance-response/)
+- [GetV1FetchResponse](https://apis.io/schemas/gimmepage/gimmepage-get-v1-fetch-response/)
+- [PostItemsRequest](https://apis.io/schemas/gimmepage/gimmepage-post-items-request/)
+- [PostV1FetchRequest](https://apis.io/schemas/gimmepage/gimmepage-post-v1-fetch-request/)
+- [PostV1FetchResponse](https://apis.io/schemas/gimmepage/gimmepage-post-v1-fetch-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Gimmepage Context](https://apis.io/jsonld/gimmepage/gimmepage-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [GimmePage API Rules](https://apis.io/rules/gimmepage/gimmepage-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [GimmePage Authentication](https://apis.io/security/gimmepage/gimmepage-authentication/)
+- [GimmePage Domain Security](https://apis.io/security/gimmepage/gimmepage-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [GimmePage Plans Pricing](https://apis.io/plans/gimmepage/gimmepage-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://gimmepage.com/)
+- [Documentation](https://gimmepage.com/docs/api)
+- [Getting started](https://gimmepage.com/docs)
+- [API reference](https://gimmepage.com/docs/api)
+- [Pricing](https://gimmepage.com/pricing)
+- [Support](https://gimmepage.com/contact)
+- [Changelog](https://gimmepage.com/changelog)
+- [Terms of service](https://gimmepage.com/terms)
+- [Privacy policy](https://gimmepage.com/privacy)
+- [Status](https://gimmepage.com/status)
+
+## API Evangelist rating
+
+**Kin Score 55.0** — strong · rubric 0.30.0 · scored 2026-12-04
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 62.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 45.2 |
+| Access clarity | 51.5 |
+
+**Agent readiness 17.8** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/gimmepage/](https://apis.io/providers/gimmepage/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for GimmePage: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/gimmepage/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).

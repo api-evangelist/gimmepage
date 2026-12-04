@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-GimmePage provides a pay‑as‑you‑go web‑scraping API that returns the original HTML, browser‑rendered HTML, or Markdown of any public web page. Users send a page URL and receive the content along with metadata such as source status, final URL, and request cost. Credits are charged only for successful fetches, never expire, and start at $0.25 per 1,000 pages. The service offers optional residential proxy routing and rendering options, with no subscription fees. Documentation, pricing, and support are publicly available, and the API is accessible via simple GET requests with an API key in the Authorization header.
+GimmePage provides a pay‑as‑you‑go web scraping API that returns the original HTML, browser‑rendered HTML, or Markdown for any public page. It charges per page with no subscription, offers free credits for failed requests, and includes pricing details on its site. The service is operated by Oddbench and emphasizes simplicity, transparency, and developer‑friendly usage.
 
-**Areas:** Company · WebScraping · API · PayAsYouGo · DataExtraction
+**Areas:** Company · WebScraping · API · PayAsYouGo · DataExtraction · DeveloperTools
 
 ## GimmePage on APIs.io
 
@@ -74,7 +74,7 @@ Everything profiled for GimmePage is published on APIs.io rather than in this re
 
 ### APIs (2)
 
-- [GimmePage API](https://apis.io/apis/gimmepage/gimmepage-api-2/) — Public web scraping API providing original HTML, rendered HTML, or Markdown of any public web page.
+- [GimmePage API](https://apis.io/apis/gimmepage/gimmepage-api-2/) — Web scraping API providing fetch of original HTML, rendered HTML, or Markdown via GET /v1/fetch.
 - [GimmePage API](https://apis.io/apis/gimmepage/gimmepage-api/) — GimmePage API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-04); not the provider's own document.
 
 ### Published properties
@@ -123,9 +123,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://gimmepage.com/)
 - [Documentation](https://gimmepage.com/docs/api)
 - [Getting started](https://gimmepage.com/docs)
-- [API reference](https://gimmepage.com/docs/api)
 - [Pricing](https://gimmepage.com/pricing)
-- [Support](https://gimmepage.com/contact)
 - [Changelog](https://gimmepage.com/changelog)
 - [Terms of service](https://gimmepage.com/terms)
 - [Privacy policy](https://gimmepage.com/privacy)
@@ -133,18 +131,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 55.0** — strong · rubric 0.30.0 · scored 2026-12-04
+**Kin Score 53.5** — developing · rubric 0.30.0 · scored 2026-12-04
 
 | Facet | Score |
 |---|---|
-| Discoverability | 64.3 |
+| Discoverability | 73.2 |
 | Contract quality | 62.1 |
 | Contract governance | 79.1 |
 | Operational transparency | 28.6 |
-| Developer ergonomics | 45.2 |
+| Developer ergonomics | 33.3 |
 | Access clarity | 51.5 |
 
-**Agent readiness 17.8** — agent-aware
+**Agent readiness 20.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -154,7 +152,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | documented (partial credit) |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
